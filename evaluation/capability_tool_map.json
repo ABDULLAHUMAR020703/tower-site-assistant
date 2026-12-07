@@ -1,0 +1,7 @@
+{
+  "knowledge_search": "search_knowledge",
+  "image_analysis": "analyze_image",
+  "site_lookup": "lookup_site",
+  "site_history": "search_incident_history",
+  "artifact_retrieval": "find_reference_image"
+}

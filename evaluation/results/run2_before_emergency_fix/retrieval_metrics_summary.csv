@@ -1,0 +1,11 @@
+k,system,precision,recall,mrr
+3,semantic (basic),0.381,0.714,0.833
+5,semantic (basic),0.286,0.833,0.833
+3,bm25,0.286,0.619,0.768
+5,bm25,0.2,0.667,0.768
+3,hybrid,0.476,0.833,0.929
+5,hybrid,0.286,0.833,0.929
+3,hybrid + rerank,0.476,0.833,0.929
+5,hybrid + rerank,0.286,0.833,0.929
+3,hybrid + model filter + rerank,0.476,0.833,0.929
+5,hybrid + model filter + rerank,0.286,0.833,0.929

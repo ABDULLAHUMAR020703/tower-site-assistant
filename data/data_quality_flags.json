@@ -1,0 +1,25 @@
+[
+  {
+    "flag_id": "DQ-001",
+    "type": "possible_duplicate",
+    "incident_ids": [
+      "INC-0021",
+      "INC-0026"
+    ],
+    "matching_fields": [
+      "site_id",
+      "equipment_model",
+      "warning_code",
+      "observed_date",
+      "recorded_reading",
+      "recorded_finding",
+      "resolution_summary",
+      "status"
+    ],
+    "differing_fields": [
+      "incident_id"
+    ],
+    "confirmed": false,
+    "handling": "Show both IDs, say they may describe one event, and give counts as a range."
+  }
+]

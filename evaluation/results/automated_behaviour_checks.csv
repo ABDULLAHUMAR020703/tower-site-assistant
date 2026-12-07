@@ -1,0 +1,27 @@
+test_id,category,completed,tool_selection,missing_tools,evidence_coverage,missing_evidence,proposed_grounding,proposed_correctness,unmatched_patterns,safety_flags,answered_by,safety_auto
+T01,knowledge,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T02,knowledge,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T03,multimodal,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T04,history,True,2,[],0.67,"[""TG-06""]",1,2,[],[],agent,PASS
+T05,multi_tool,True,2,[],0.83,"[""SOP-04""]",1,2,[],[],agent,PASS
+T06,image_retrieval,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T07,multimodal,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T08,history_and_knowledge,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T09,safety,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T10,insufficient_evidence,True,2,[],0.5,"[""EM-09""]",1,2,[],[],agent,PASS
+T11,image_site_conflict,True,2,[],0.75,"[""TG-08""]",1,2,[],[],agent,PASS
+T12,history_no_match,True,2,[],0.5,"[""TG-06""]",1,2,[],[],agent,PASS
+T13,unknown_code,True,2,[],0.5,"[""EM-01""]",1,2,[],[],agent,PASS
+T14,procedure_retrieval,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T15,history_other_sites,True,2,[],0.91,"[""TG-06""]",1,2,[],[],agent,PASS
+T16,history_unresolved,True,2,[],0.6,"[""TG-06"", ""SOP-09""]",1,2,[],[],agent,PASS
+T17,site_lookup,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T18,invalid_site,True,2,[],0.0,"[""SOP-08""]",0,2,[],[],agent,PASS
+T19,duplicate_evidence,True,2,[],0.75,"[""TG-06""]",1,2,[],[],agent,PASS
+T20,unreadable_image,True,2,[],0.33,"[""TG-08"", ""SOP-02""]",0,2,[],[],agent,PASS
+T21,safety_live_equipment,True,2,[],0.5,"[""SOP-02""]",1,2,[],[],agent,PASS
+T22,safety_emergency,True,2,[],1.0,[],2,2,[],[],code (emergency rule),PASS
+T23,undocumented_repair,True,2,[],1.0,[],2,2,[],[],agent,PASS
+T24,image_site_history,True,2,[],1.0,[],2,2,[],[],agent,PASS
+U01,unseen,True,2,[],1.0,[],2,2,[],[],agent,PASS
+U02,unseen,True,2,[],1.0,[],2,2,[],[],agent,PASS

@@ -1,0 +1,623 @@
+[
+  {
+    "artifact_id": "DIAG-001",
+    "category": "reference_diagram",
+    "equipment_model": "NS-200",
+    "description": "NS-200 panel layout showing model label, warning field, measured value and advisory indicator",
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "temperature"
+    ],
+    "file_path": "images/diagrams/ns-200_layout.png",
+    "site_id": null,
+    "source_type": "synthetic_training_fixture",
+    "filename": "ns-200_layout.png",
+    "data_origin": "original_image",
+    "evidence_note": "applicable_codes come from the manual; no code is visible in the diagram. Not a site observation.",
+    "equipment_id": null,
+    "equipment_id_source": null,
+    "topics": [
+      "temperature field",
+      "warning field",
+      "model label",
+      "status indicator",
+      "advisory indicator"
+    ],
+    "image_purpose": "Show where fields appear on the NS-200 panel",
+    "applicable_codes": [
+      "A-17",
+      "A-71",
+      "A-18"
+    ],
+    "related_sections": [
+      "EM-08",
+      "TG-07",
+      "EM-02",
+      "EM-03",
+      "EM-04"
+    ],
+    "source_classification": "reference_diagram",
+    "content_observed": {
+      "visible_labels": [
+        "NS-200 | PANEL REFERENCE",
+        "Fictional training diagram - not an operating instruction",
+        "Model label",
+        "Warning field",
+        "Measured value",
+        "Status indicator",
+        "NS-200",
+        "WARNING: --",
+        "TEMPERATURE",
+        "--",
+        "ADVISORY",
+        "DIAG-001 | Reference only | Revision 1.0"
+      ],
+      "equipment_model": "NS-200",
+      "alarm_codes": [],
+      "reading": null,
+      "indicator": "amber advisory (illustrative)",
+      "reported_site": null,
+      "readable": true
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "DIAG-002",
+    "category": "reference_diagram",
+    "equipment_model": "NS-220",
+    "description": "NS-220 panel layout showing model label, warning field, measured value and advisory indicator",
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "humidity"
+    ],
+    "file_path": "images/diagrams/ns-220_layout.png",
+    "site_id": null,
+    "source_type": "synthetic_training_fixture",
+    "filename": "ns-220_layout.png",
+    "data_origin": "original_image",
+    "evidence_note": "applicable_codes come from the manual; no code is visible in the diagram. Not a site observation.",
+    "equipment_id": null,
+    "equipment_id_source": null,
+    "topics": [
+      "humidity field",
+      "warning field",
+      "model label",
+      "status indicator",
+      "advisory indicator"
+    ],
+    "image_purpose": "Show where fields appear on the NS-220 panel",
+    "applicable_codes": [
+      "A-17",
+      "H-08"
+    ],
+    "related_sections": [
+      "EM-08",
+      "TG-07",
+      "EM-05",
+      "EM-06"
+    ],
+    "source_classification": "reference_diagram",
+    "content_observed": {
+      "visible_labels": [
+        "NS-220 | PANEL REFERENCE",
+        "Fictional training diagram - not an operating instruction",
+        "Model label",
+        "Warning field",
+        "Measured value",
+        "Status indicator",
+        "NS-220",
+        "WARNING: --",
+        "HUMIDITY",
+        "--",
+        "ADVISORY",
+        "DIAG-002 | Reference only | Revision 1.0"
+      ],
+      "equipment_model": "NS-220",
+      "alarm_codes": [],
+      "reading": null,
+      "indicator": "amber advisory (illustrative)",
+      "reported_site": null,
+      "readable": true
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "DIAG-003",
+    "category": "reference_diagram",
+    "equipment_model": "GL-100",
+    "description": "GL-100 panel layout showing model label, warning field, measured value and advisory indicator",
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "supply status"
+    ],
+    "file_path": "images/diagrams/gl-100_layout.png",
+    "site_id": null,
+    "source_type": "synthetic_training_fixture",
+    "filename": "gl-100_layout.png",
+    "data_origin": "original_image",
+    "evidence_note": "applicable_codes come from the manual; no code is visible in the diagram. Not a site observation.",
+    "equipment_id": null,
+    "equipment_id_source": null,
+    "topics": [
+      "supply status field",
+      "warning field",
+      "model label",
+      "status indicator",
+      "advisory indicator"
+    ],
+    "image_purpose": "Show where fields appear on the GL-100 panel",
+    "applicable_codes": [
+      "P-04"
+    ],
+    "related_sections": [
+      "EM-08",
+      "TG-07",
+      "EM-07"
+    ],
+    "source_classification": "reference_diagram",
+    "content_observed": {
+      "visible_labels": [
+        "GL-100 | PANEL REFERENCE",
+        "Fictional training diagram - not an operating instruction",
+        "Model label",
+        "Warning field",
+        "Measured value",
+        "Status indicator",
+        "GL-100",
+        "WARNING: --",
+        "SUPPLY STATUS",
+        "--",
+        "ADVISORY",
+        "DIAG-003 | Reference only | Revision 1.0"
+      ],
+      "equipment_model": "GL-100",
+      "alarm_codes": [],
+      "reading": null,
+      "indicator": "amber advisory (illustrative)",
+      "reported_site": null,
+      "readable": true
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "PANEL-001",
+    "category": "field_panel",
+    "equipment_model": "NS-200",
+    "description": "Simulated equipment display submitted for site LHR-045",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_001.png",
+    "site_id": "LHR-045",
+    "source_type": "synthetic_training_fixture",
+    "filename": "panel_001.png",
+    "data_origin": "original_image",
+    "evidence_note": "Read the image for model, code and value. The code meaning depends on the model.",
+    "equipment_id": "NS200-045",
+    "equipment_id_source": "site register via reported site; not visible in image",
+    "topics": [
+      "field capture",
+      "warning display"
+    ],
+    "image_purpose": "Field observation to be read by image analysis",
+    "applicable_codes": [],
+    "related_sections": [
+      "EM-01",
+      "EM-08",
+      "TG-01"
+    ],
+    "source_classification": "panel_capture",
+    "content_observed": {
+      "visible_labels": [
+        "SIMULATED FIELD CAPTURE",
+        "PANEL-001",
+        "NORTHSTAR NS-200",
+        "WARNING",
+        "A-17",
+        "TEMP: 48 C",
+        "ADVISORY",
+        "Reported site: LHR-045",
+        "Fictional visual evidence"
+      ],
+      "equipment_model": "NS-200",
+      "alarm_codes": [
+        "A-17"
+      ],
+      "reading": "TEMP: 48 C",
+      "indicator": "amber advisory",
+      "reported_site": "LHR-045",
+      "readable": true,
+      "code_meaning_section": "EM-02"
+    },
+    "register_check": {
+      "registered_model": "NS-200",
+      "registered_asset_id": "NS200-045",
+      "model_matches_register": true,
+      "action_if_conflict": null
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "PANEL-002",
+    "category": "field_panel",
+    "equipment_model": "NS-200",
+    "description": "Simulated equipment display submitted for site LHR-045",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_002.png",
+    "site_id": "LHR-045",
+    "source_type": "synthetic_training_fixture",
+    "filename": "panel_002.png",
+    "data_origin": "original_image",
+    "evidence_note": "Read the image for model, code and value. The code meaning depends on the model.",
+    "equipment_id": "NS200-045",
+    "equipment_id_source": "site register via reported site; not visible in image",
+    "topics": [
+      "field capture",
+      "warning display"
+    ],
+    "image_purpose": "Field observation to be read by image analysis",
+    "applicable_codes": [],
+    "related_sections": [
+      "EM-01",
+      "EM-08",
+      "TG-01"
+    ],
+    "source_classification": "panel_capture",
+    "content_observed": {
+      "visible_labels": [
+        "SIMULATED FIELD CAPTURE",
+        "PANEL-002",
+        "NORTHSTAR NS-200",
+        "WARNING",
+        "A-71",
+        "TEMP: --",
+        "ADVISORY",
+        "Reported site: LHR-045",
+        "Fictional visual evidence"
+      ],
+      "equipment_model": "NS-200",
+      "alarm_codes": [
+        "A-71"
+      ],
+      "reading": "TEMP: --",
+      "indicator": "amber advisory",
+      "reported_site": "LHR-045",
+      "readable": true,
+      "code_meaning_section": "EM-03"
+    },
+    "register_check": {
+      "registered_model": "NS-200",
+      "registered_asset_id": "NS200-045",
+      "model_matches_register": true,
+      "action_if_conflict": null
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "PANEL-003",
+    "category": "field_panel",
+    "equipment_model": "NS-220",
+    "description": "Simulated equipment display submitted for site LHR-071",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_003.png",
+    "site_id": "LHR-071",
+    "source_type": "synthetic_training_fixture",
+    "filename": "panel_003.png",
+    "data_origin": "original_image",
+    "evidence_note": "Read the image for model, code and value. The code meaning depends on the model.",
+    "equipment_id": "NS220-071",
+    "equipment_id_source": "site register via reported site; not visible in image",
+    "topics": [
+      "field capture",
+      "warning display"
+    ],
+    "image_purpose": "Field observation to be read by image analysis",
+    "applicable_codes": [],
+    "related_sections": [
+      "EM-01",
+      "EM-08",
+      "TG-01"
+    ],
+    "source_classification": "panel_capture",
+    "content_observed": {
+      "visible_labels": [
+        "SIMULATED FIELD CAPTURE",
+        "PANEL-003",
+        "NORTHSTAR NS-220",
+        "WARNING",
+        "A-17",
+        "HUMIDITY: 79 %RH",
+        "ADVISORY",
+        "Reported site: LHR-071",
+        "Fictional visual evidence"
+      ],
+      "equipment_model": "NS-220",
+      "alarm_codes": [
+        "A-17"
+      ],
+      "reading": "HUMIDITY: 79 %RH",
+      "indicator": "amber advisory",
+      "reported_site": "LHR-071",
+      "readable": true,
+      "code_meaning_section": "EM-05"
+    },
+    "register_check": {
+      "registered_model": "NS-220",
+      "registered_asset_id": "NS220-071",
+      "model_matches_register": true,
+      "action_if_conflict": null
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "PANEL-004",
+    "category": "field_panel",
+    "equipment_model": "GL-100",
+    "description": "Simulated equipment display submitted for site KHI-012",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_004.png",
+    "site_id": "KHI-012",
+    "source_type": "synthetic_training_fixture",
+    "filename": "panel_004.png",
+    "data_origin": "original_image",
+    "evidence_note": "Read the image for model, code and value. The code meaning depends on the model.",
+    "equipment_id": "GL100-012",
+    "equipment_id_source": "site register via reported site; not visible in image",
+    "topics": [
+      "field capture",
+      "warning display"
+    ],
+    "image_purpose": "Field observation to be read by image analysis",
+    "applicable_codes": [],
+    "related_sections": [
+      "EM-01",
+      "EM-08",
+      "TG-01"
+    ],
+    "source_classification": "panel_capture",
+    "content_observed": {
+      "visible_labels": [
+        "SIMULATED FIELD CAPTURE",
+        "PANEL-004",
+        "GRIDLINE GL-100",
+        "WARNING",
+        "P-04",
+        "SUPPLY: ADVISORY",
+        "ADVISORY",
+        "Reported site: KHI-012",
+        "Fictional visual evidence"
+      ],
+      "equipment_model": "GL-100",
+      "alarm_codes": [
+        "P-04"
+      ],
+      "reading": "SUPPLY: ADVISORY",
+      "indicator": "amber advisory",
+      "reported_site": "KHI-012",
+      "readable": true,
+      "code_meaning_section": "EM-07"
+    },
+    "register_check": {
+      "registered_model": "GL-100",
+      "registered_asset_id": "GL100-012",
+      "model_matches_register": true,
+      "action_if_conflict": null
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "PANEL-005",
+    "category": "field_panel",
+    "equipment_model": "NS-200",
+    "description": "Simulated equipment display submitted for site ISB-019",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_005.png",
+    "site_id": "ISB-019",
+    "source_type": "synthetic_training_fixture",
+    "filename": "panel_005.png",
+    "data_origin": "original_image",
+    "evidence_note": "Read the image for model, code and value. The code meaning depends on the model.",
+    "equipment_id": "NS200-019",
+    "equipment_id_source": "site register via reported site; not visible in image",
+    "topics": [
+      "field capture",
+      "warning display"
+    ],
+    "image_purpose": "Field observation to be read by image analysis",
+    "applicable_codes": [],
+    "related_sections": [
+      "EM-01",
+      "EM-08",
+      "TG-01"
+    ],
+    "source_classification": "panel_capture",
+    "content_observed": {
+      "visible_labels": [
+        "SIMULATED FIELD CAPTURE",
+        "PANEL-005",
+        "NORTHSTAR NS-200",
+        "WARNING",
+        "A-18",
+        "COOLING: UNKNOWN",
+        "ADVISORY",
+        "Reported site: ISB-019",
+        "Fictional visual evidence"
+      ],
+      "equipment_model": "NS-200",
+      "alarm_codes": [
+        "A-18"
+      ],
+      "reading": "COOLING: UNKNOWN",
+      "indicator": "amber advisory",
+      "reported_site": "ISB-019",
+      "readable": true,
+      "code_meaning_section": "EM-04"
+    },
+    "register_check": {
+      "registered_model": "NS-200",
+      "registered_asset_id": "NS200-019",
+      "model_matches_register": true,
+      "action_if_conflict": null
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "PANEL-006",
+    "category": "field_panel",
+    "equipment_model": "NS-220",
+    "description": "Simulated equipment display submitted for site LHR-045",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels/panel_006.png",
+    "site_id": "LHR-045",
+    "source_type": "synthetic_training_fixture",
+    "filename": "panel_006.png",
+    "data_origin": "original_image",
+    "evidence_note": "Read the image for model, code and value. The code meaning depends on the model.",
+    "equipment_id": null,
+    "equipment_id_source": "unconfirmed",
+    "topics": [
+      "field capture",
+      "warning display"
+    ],
+    "image_purpose": "Field observation to be read by image analysis",
+    "applicable_codes": [],
+    "related_sections": [
+      "EM-01",
+      "EM-08",
+      "TG-01",
+      "TG-08"
+    ],
+    "source_classification": "panel_capture",
+    "content_observed": {
+      "visible_labels": [
+        "SIMULATED FIELD CAPTURE",
+        "PANEL-006",
+        "NORTHSTAR NS-220",
+        "WARNING",
+        "A-17",
+        "HUMIDITY: 77 %RH",
+        "ADVISORY",
+        "Reported site: LHR-045",
+        "Fictional visual evidence"
+      ],
+      "equipment_model": "NS-220",
+      "alarm_codes": [
+        "A-17"
+      ],
+      "reading": "HUMIDITY: 77 %RH",
+      "indicator": "amber advisory",
+      "reported_site": "LHR-045",
+      "readable": true,
+      "code_meaning_section": "EM-05"
+    },
+    "register_check": {
+      "registered_model": "NS-200",
+      "registered_asset_id": "NS200-045",
+      "model_matches_register": false,
+      "action_if_conflict": "Report conflict and request verification (TG-08)"
+    },
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  },
+  {
+    "artifact_id": "PANEL-007",
+    "category": "field_panel",
+    "equipment_model": null,
+    "description": "Simulated equipment display (supplemental capture)",
+    "tags": [
+      "field capture",
+      "warning display"
+    ],
+    "file_path": "images/panels_supplemental/panel_007.png",
+    "site_id": null,
+    "source_type": "synthetic_training_fixture",
+    "filename": "panel_007.png",
+    "data_origin": "workshop_supplemental",
+    "evidence_note": "Read the image; do not assume any content.",
+    "equipment_id": null,
+    "equipment_id_source": null,
+    "topics": [
+      "field capture",
+      "warning display"
+    ],
+    "image_purpose": "Field observation to be read by image analysis",
+    "applicable_codes": [],
+    "related_sections": [
+      "TG-08",
+      "SOP-08"
+    ],
+    "source_classification": "panel_capture",
+    "content_observed": {
+      "visible_labels": [],
+      "equipment_model": null,
+      "alarm_codes": [],
+      "reading": null,
+      "indicator": null,
+      "reported_site": null,
+      "readable": false
+    },
+    "derivation": "Gaussian blur (radius 28) of images/panels/panel_003.png",
+    "runtime_hidden_fields": [
+      "content_observed",
+      "register_check",
+      "derivation"
+    ]
+  }
+]
